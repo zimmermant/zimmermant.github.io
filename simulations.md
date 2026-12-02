@@ -117,6 +117,14 @@ Interactive sandboxes I built for PHYS-291 Statics. Each one runs in your browse
     </div>
   </a>
 
+  <a class="sim-card" href="https://zimmermant.github.io/wedge-spring/">
+    <img src="/img/simulations/wedge-spring.png" alt="Screenshot: block B on wedge A's sloped face, A pushed against a spring and P at 30 degrees on B's corner, with the free-body diagrams of B and A and a ring at each end of every friction choice" loading="lazy">
+    <div class="sim-body">
+      <h3>When does B slip?</h3>
+      <p>A wedge pushed into a spring, a block about to slip on its face. Predict which way each of the three friction forces points, then check.</p>
+    </div>
+  </a>
+
 </div>
 
 <p class="sim-source">Source code for each simulation is on my <a href="https://github.com/zimmermant?tab=repositories">GitHub</a> page, under an MIT license.</p>
